@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+build/
+dist/
+
+autosave/
+
+venv/
+.venv/
+
+*.log
+*.tmp
+*.lnk
